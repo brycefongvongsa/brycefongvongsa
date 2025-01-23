@@ -1,11 +1,12 @@
 ### Hi there 👋
 
 🔭 I’m currently working on
-- My portfolio
+- Hackerrank leetcode
 
 🌱 I’m currently learning
 - Python
-- JS
+- DBT
+- Dagster
 
  
 <!--
