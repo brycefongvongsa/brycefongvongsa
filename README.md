@@ -1,13 +1,4 @@
 ### Hi there 👋
-
-🔭 I’m currently working on
-- Hackerrank leetcode
-
-🌱 I’m currently learning
-- Python
-- DBT
-- Dagster
-
  
 <!--
 **staplesz/staplesz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
